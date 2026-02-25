@@ -1,0 +1,50 @@
+categoria,dificultad,puntaje,enunciado,opcion_1,opcion_2,opcion_3,respuesta_correcta
+Geografía,Fácil,3,¿Cuál es la capital de Francia?,Londres,Berlin,Madrid,Paris
+Geografía,Fácil,3,¿En qué continente está Egipto?,Asia,Oceanía,Europa,África
+Geografía,Normal,6,¿Qué océano baña las costas de Argentina?,Ártico,Pacífico,Índico,Atlántico
+Geografía,Normal,6,¿Cuál es el país más grande del mundo?,Canadá,Estados Unidos,China,Rusia
+Geografía,Difícil,9,¿Qué cordillera atraviesa América del Sur?,Himalaya,Montañas Rocosas,Alpes,Andes
+Geografía,Difícil,9,¿Qué país tiene más islas en el mundo?,Indonesia,Filipinas,Japón,Suecia
+Geografía,Fácil,3,¿En qué hemisferio está Argentina?,Norte,Oeste,Este,Sur
+Historia,Normal,6,¿Quién pintó la Mona Lisa?,Vincent van Gogh,Pablo Picasso,Michelangelo,Leonardo da Vinci
+Historia,Fácil,3,¿En qué año llegó Colón a América?,1488,1500,1600,1492
+Historia,Fácil,3,¿Qué guerra dividió Alemania en dos países?,Primera Guerra Mundial,Guerra de los Treinta Años,Guerra Fría,Segunda Guerra Mundial
+Historia,Normal,6,¿Quién fue el primer presidente de Argentina?,San Martín,Urquiza,Belgrano,Rivadavia
+Historia,Difícil,9,¿Qué imperio construyó Machu Picchu?,Azteca,Olmeca,Maya,Inca
+Historia,Difícil,9,¿Quién fue Juana de Arco?,Reina,Esclava,Santa,Guerrera
+Historia,Normal,6,¿Qué muro cayó en 1989?,El muro de Adriano,El muro de China,El muro romano,El muro de Berlín
+Ciencia,Normal,6,¿Cuál es el planeta más grande de nuestro sistema solar?,Marte,Tierra,Saturno,Jupiter
+Ciencia,Fácil,3,¿Qué gas respiramos principalmente?,Nitrógeno,Dióxido de carbono,Hidrógeno,Oxígeno
+Ciencia,Fácil,3,¿Cuál es el símbolo químico del agua?,NaCl,CO2,O2,H2O
+Ciencia,Normal,6,¿Cuántos planetas hay en el sistema solar?,7,10,9,8
+Ciencia,Difícil,9,¿Qué científico propuso la teoría de la relatividad?,Newton,Tesla,Galileo,Einstein
+Ciencia,Difícil,9,¿Cuál es la unidad básica de la vida?,Átomo,Molécula,Tejido,Célula
+Ciencia,Normal,6,¿Qué parte del cuerpo produce insulina?,Hígado,Estómago,Riñón,Páncreas
+Deportes,Fácil,3,¿Cuántos jugadores tiene un equipo de fútbol en la cancha?,9,10,7,11
+Deportes,Fácil,3,¿En qué deporte se usa una raqueta?,Fútbol,Básquet,Vóley,Tenis
+Deportes,Normal,6,¿Quién ganó el Mundial de fútbol 2022?,Francia,Alemania,Brasil,Argentina
+Deportes,Normal,6,¿Cuántos puntos vale un triple en básquet?,1,2,4,3
+Deportes,Difícil,9,¿Qué país organiza los Juegos Olímpicos de 2024?,EEUU,España,Japón,Francia
+Deportes,Difícil,9,¿Qué nadador ganó más medallas olímpicas?,Spitz,Thorpe,Lochte,Phelps
+Deportes,Normal,6,¿Qué deporte se practica en Wimbledon?,Críquet,Golf,Fútbol,Tenis
+Tecnología,Normal,6,¿Qué empresa es la creadora del sistema operativo Android?,Apple,Microsoft,Samsung,Google
+Tecnología,Fácil,3,¿Qué aparato usamos para hacer llamadas?,Computadora,Tablet,Impresora,Celular
+Tecnología,Fácil,3,¿Qué es una 'app'?,Un sistema operativo,Un hardware,Una red,Un programa
+Tecnología,Normal,6,¿Qué es un CPU?,Memoria,Placa madre,Pantalla,Procesador
+Tecnología,Difícil,9,¿Qué significa 'HTML'?,Hyperlink and Text Markup Language,High Text Machine Language,HyperTools Marked Language,HyperText Markup Language
+Tecnología,Difícil,9,¿Qué año se fundó Microsoft?,1985,1980,1990,1975
+Tecnología,Normal,6,¿Qué invento revolucionó el acceso a internet móvil?,Router,WiFi,Bluetooth,4G
+Arte,Difícil,9,¿En qué ciudad se encuentra el famoso Coliseo Romano?,Atenas,Estambul,Florencia,Roma
+Arte,Fácil,3,¿Qué se necesita para pintar un cuadro?,Lapicera,Escuadra,Lentes,Pincel
+Arte,Fácil,3,¿Qué estilo usaba Picasso?,Impresionismo,Surrealismo,Realismo,Cubismo
+Arte,Normal,6,¿Qué es el muralismo?,Pintura sobre tela,Fotografía,Escultura,Pintura en muros
+Arte,Normal,6,¿Qué famoso pintor cortó parte de su oreja?,Picasso,Monet,Da Vinci,Van Gogh
+Arte,Difícil,9,¿Dónde nació Salvador Dalí?,Madrid,Barcelona,Valencia,Figueres
+Arte,Normal,6,¿Qué técnica se usa en el grafiti?,Acuarela,Acrílico,Óleo,Spray
+Música,Normal,6,¿Quién es conocido como el 'Rey del Pop'?,Freddie Mercury,Elvis Presley,Madonna,Michael Jackson
+Música,Fácil,3,¿Qué instrumento tiene teclas blancas y negras?,Guitarra,Batería,Violín,Piano
+Música,Fácil,3,¿Qué cantante argentino canta 'Color Esperanza'?,Luis Miguel,Fito Páez,Charly García,Diego Torres
+Música,Normal,6,¿A qué género pertenece AC/DC?,Pop,Reggaeton,Jazz,Rock
+Música,Difícil,9,¿Qué compositor es autor de la 5ª sinfonía?,Mozart,Bach,Vivaldi,Beethoven
+Música,Difícil,9,¿Qué país es la cuna del reggae?,Brasil,Puerto Rico,Cuba,Jamaica
+Música,Normal,6,¿Qué banda escribió 'Bohemian Rhapsody'?,Led Zeppelin,The Beatles,Rolling Stones,Queen
